@@ -159,7 +159,7 @@ author_profile: true
       <p class="timeline-role">M.Eng. in Computer Technology</p>
       <div class="timeline-meta">
         <span><i class="far fa-calendar-alt"></i> Sep. 2019 – Jun. 2022</span>
-        <span><i class="fas fa-user-tie"></i> Supervisor: <a href="https://guyuelee.github.io/blog.github.io/">Prof. Guyue Li</a></span>
+        <span><i class="fas fa-user-tie"></i> Supervisor: <a href="https://jiushihema.github.io/pls_lab/teacher/">Prof. Guyue Li</a></span>
       </div>
     </div>
   </article>
