@@ -64,6 +64,7 @@ I am seeking any postdoctoral and research positions now. Please contact me if y
 </style>
 <div class="news-scroll-container" markdown="1">
 
+- *2026.12*: Our paper, **Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models**, is accepted by IEEE Transactions on Dependable and Secure Computing.
 - *2026.11*: Invited to serve as an Associate Editor for [Journal on Wireless Communications and Networking](https://jwcn-eurasipjournals.springeropen.com/).
 - *2026.11*: Invited to serve as a reviewer for [WWW 2027](https://www2027.thewebconf.org/), [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027), and [ICML 2027](https://icml.cc/Conferences/2027).
 - *2026.10*: Successfully defended my PhD thesis! 🎉🎉
@@ -97,6 +98,10 @@ I am seeking any postdoctoral and research positions now. Please contact me if y
 
 <span class='anchor' id='selected-publications'></span>
 # Selected Publications ([Full]({{ '/publications/' | relative_url }}))
+
+- **[TDSC'26]** **[Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models](https://arxiv.org/abs/2602.09431)** <br />
+<span class="publication-authors" markdown="span">**Xinwei Zhang**, Li Bai, Tianwei Zhang, Youqian Zhang, Qingqing Ye, Hangcheng Liu, Yingnan Zhao, Ruochen Du, Haibo Hu#</span><br />
+<span class="publication-venue" markdown="span">_IEEE Transactions on Dependable and Secure Computing (TDSC)_, 2026.</span>
 
 - **[NeurIPS'26]** **[Invisible Ink, Visible Lies: How Production Watermarking Causes LLMs to Hallucinate](https://arxiv.org/abs/2610.04860)** <br />
 <span class="publication-authors" markdown="span">Haocheng Ye<sup>*</sup>, Aoting Hu<sup>*</sup>, **Xinwei Zhang**#, Xunzhu Tang, Shuchao Pang#, Jason Xue</span><br />

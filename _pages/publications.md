@@ -98,6 +98,10 @@ author_profile: true
 
 <div class="publication-cards" markdown="1">
 
+- **[TDSC'26]** **[Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models](https://arxiv.org/abs/2602.09431)** ![CCF-A](https://img.shields.io/badge/CCF-A-red) <br />
+<span class="publication-authors" markdown="span">**<ins>Xinwei Zhang</ins>**, Li Bai, Tianwei Zhang, Youqian Zhang, Qingqing Ye, Hangcheng Liu, Yingnan Zhao, Ruochen Du, Haibo Hu#</span><br />
+<span class="publication-venue" markdown="span">_IEEE Transactions on Dependable and Secure Computing (TDSC)_, 2026.</span><span class="pub-links"><a class="pub-icon pub-icon--pdf" href="https://arxiv.org/pdf/2602.09431" target="_blank" rel="noopener" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
+
 - **[NeurIPS'26]** **[Invisible Ink, Visible Lies: How Production Watermarking Causes LLMs to Hallucinate](https://arxiv.org/abs/2610.04860)** ![CCF-A](https://img.shields.io/badge/CCF-A-red) <br />
 <span class="publication-authors" markdown="span">Haocheng Ye<sup>*</sup>, Aoting Hu<sup>*</sup>, **<ins>Xinwei Zhang</ins>**#, Xunzhu Tang, Shuchao Pang#, Jason Xue</span><br />
 <span class="publication-venue" markdown="span">_Neural Information Processing Systems (NeurIPS)_, 2026.</span><span class="pub-links"><a class="pub-icon pub-icon--code" href="https://github.com/Haocheng-NJUST/WM-Hallucination" target="_blank" rel="noopener" aria-label="Code" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="pub-icon pub-icon--pdf" href="https://arxiv.org/pdf/2610.04860" target="_blank" rel="noopener" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
