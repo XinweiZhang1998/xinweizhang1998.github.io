@@ -21,7 +21,6 @@ Feel free to drop me an email if you want to collaborate or have a discussion!
   .page__content a.advisor-link:active {
     color: #1e3a8a;
     font-weight: 700;
-    background: linear-gradient(transparent 62%, #dbeafe 62%);
   }
 </style>
 
