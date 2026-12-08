@@ -141,7 +141,8 @@ I am seeking any postdoctoral and research positions now. Please contact me if y
     .page-toc {
       display: block;
       position: fixed;
-      top: 6.5rem;
+      top: 50%;
+      transform: translateY(-50%);
       right: max(1rem, calc((100vw - 1280px) / 2 + 0.5rem));
       z-index: 40;
       width: 11.5rem;
