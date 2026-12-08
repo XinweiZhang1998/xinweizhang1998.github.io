@@ -8,31 +8,16 @@ author_profile: true
 <style>
   .publication-cards > ul {
     display: grid;
-    gap: 0.6rem;
+    gap: 1.1rem;
     margin: 1rem 0 2.5rem;
     padding: 0;
     list-style: none;
   }
 
   .publication-cards > ul > li {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 0;
     margin: 0;
-    padding: 0.9rem 1.65rem;
-    overflow: hidden;
-    border: 1px solid #e6e8eb;
-    border-radius: 1rem;
-    background: #fff;
-    box-shadow: 0 0.35rem 1.2rem rgba(31, 41, 55, 0.06);
+    padding: 0;
     line-height: 1.55;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-
-  .publication-cards > ul > li:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 0.7rem 1.8rem rgba(31, 41, 55, 0.1);
   }
 
   .publication-cards > ul > li > p {
@@ -83,8 +68,6 @@ author_profile: true
 
   @media (max-width: 600px) {
     .publication-cards > ul > li {
-      min-height: 0;
-      padding: 0.8rem 1.25rem;
       font-size: 0.92rem;
     }
   }
