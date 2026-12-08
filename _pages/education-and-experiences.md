@@ -130,7 +130,7 @@ author_profile: true
       <h3>The Hong Kong Polytechnic University</h3>
       <p class="timeline-role">Ph.D.</p>
       <div class="timeline-meta">
-        <span><i class="far fa-calendar-alt"></i> Sep. 2023 – Aug. 2026 (Expected)</span>
+        <span><i class="far fa-calendar-alt"></i> Sep. 2023 – Dec. 2026</span>
         <span><i class="fas fa-user-tie"></i> Supervisor: <a href="https://haibohu.org/">Prof. Haibo Hu</a></span>
       </div>
     </div>
