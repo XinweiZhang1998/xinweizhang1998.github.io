@@ -58,8 +58,13 @@ author_profile: true
   }
 
   .pub-rank {
-    padding: 0 0.1em;
-    background: linear-gradient(transparent 58%, rgba(239, 68, 68, 0.35) 58%);
+    padding: 0 0.2em;
+    border-radius: 0.15em;
+    background: rgba(239, 68, 68, 0.3);
+  }
+
+  .pub-rank--low {
+    background: rgba(59, 130, 246, 0.25);
   }
 
   @media (max-width: 600px) {
@@ -129,11 +134,11 @@ author_profile: true
 <span class="publication-authors" markdown="span">**<ins>Xinwei Zhang</ins>**, Guyue Li#, Junqing Zhang, Linning Peng, Aiqun Hu, Xianbin Wang</span><br />
 <span class="publication-venue" markdown="span">_IEEE Transactions on Vehicular Technology (TVT)_, vol. 73, no. 7, pp. 10135–10149, July 2024.</span><span class="pub-links"><a class="pub-icon pub-icon--pdf" href="https://xinweizhang1998.github.io/_pages/File/TVT24_MultiEnvSKG.pdf" target="_blank" rel="noopener" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
-- **[ICC'24 &#124; <span class="pub-rank">CCF-C</span>]** [**A Secure and Reliable Blockchain-based Audit Log System**](https://ieeexplore.ieee.org/document/10623012) <br />
+- **[ICC'24 &#124; <span class="pub-rank pub-rank--low">CCF-C</span>]** [**A Secure and Reliable Blockchain-based Audit Log System**](https://ieeexplore.ieee.org/document/10623012) <br />
 <span class="publication-authors" markdown="span">Zhonghao Liu, **<ins>Xinwei Zhang</ins>**, Guyue Li, Helei Cui, Jiaheng Wang, Bin Xiao#</span><br />
 <span class="publication-venue" markdown="span">_IEEE International Conference on Communications (ICC)_, 2024.</span>
 
-- **[ICC'23 &#124; <span class="pub-rank">CCF-C</span>]** [**DBE-voting: A Privacy-preserving and Auditable Blockchain-based E-voting System**](https://ieeexplore.ieee.org/document/10279692) <br />
+- **[ICC'23 &#124; <span class="pub-rank pub-rank--low">CCF-C</span>]** [**DBE-voting: A Privacy-preserving and Auditable Blockchain-based E-voting System**](https://ieeexplore.ieee.org/document/10279692) <br />
 <span class="publication-authors" markdown="span">Zhonghao Liu, **<ins>Xinwei Zhang</ins>**, Laphou Lao, Guyue Li, Bin Xiao#</span><br />
 <span class="publication-venue" markdown="span">_IEEE International Conference on Communications (ICC)_, 2023.</span><span class="pub-links"><a class="pub-icon pub-icon--pdf" href="https://xinweizhang1998.github.io/_pages/File/2023-ICC.pdf" target="_blank" rel="noopener" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
