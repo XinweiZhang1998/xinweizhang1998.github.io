@@ -22,6 +22,10 @@ Feel free to drop me an email if you want to collaborate or have a discussion!
     color: #1e3a8a;
     font-weight: 700;
   }
+
+  .self-name {
+    color: #1e3a8a;
+  }
 </style>
 
 <p class="scholar-citations">
@@ -122,27 +126,27 @@ I am seeking any postdoctoral and research positions now. Please contact me if y
 # Selected Publications ([Full]({{ '/publications/' | relative_url }}))
 
 - **[TDSC'26]** **[Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models](https://arxiv.org/abs/2602.09431)** <br />
-<span class="publication-authors" markdown="span">**Xinwei Zhang**, Li Bai, Tianwei Zhang, Youqian Zhang, Qingqing Ye, Hangcheng Liu, Yingnan Zhao, Ruochen Du, Haibo Hu#</span><br />
+<span class="publication-authors" markdown="span"><span class="self-name">Xinwei Zhang</span>, Li Bai, Tianwei Zhang, Youqian Zhang, Qingqing Ye, Hangcheng Liu, Yingnan Zhao, Ruochen Du, Haibo Hu#</span><br />
 <span class="publication-venue" markdown="span">_IEEE Transactions on Dependable and Secure Computing (TDSC)_, 2026.</span>
 
 - **[NeurIPS'26]** **[Invisible Ink, Visible Lies: How Production Watermarking Causes LLMs to Hallucinate](https://arxiv.org/abs/2610.04860)** <br />
-<span class="publication-authors" markdown="span">Haocheng Ye<sup>*</sup>, Aoting Hu<sup>*</sup>, **Xinwei Zhang**#, Xunzhu Tang, Shuchao Pang#, Jason Xue</span><br />
+<span class="publication-authors" markdown="span">Haocheng Ye<sup>*</sup>, Aoting Hu<sup>*</sup>, <span class="self-name">Xinwei Zhang</span>#, Xunzhu Tang, Shuchao Pang#, Jason Xue</span><br />
 <span class="publication-venue" markdown="span">_Neural Information Processing Systems (NeurIPS)_, 2026.</span>
 
 - **[ICML'26]** **[On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression](https://openreview.net/forum?id=q5sBPXOuHC)** <br />
-<span class="publication-authors" markdown="span">**Xinwei Zhang**, Hangcheng Liu, Li Bai#, Hao Wang, Qingqing Ye, Tianwei Zhang, Haibo Hu</span><br />
+<span class="publication-authors" markdown="span"><span class="self-name">Xinwei Zhang</span>, Hangcheng Liu, Li Bai#, Hao Wang, Qingqing Ye, Tianwei Zhang, Haibo Hu</span><br />
 <span class="publication-venue" markdown="span">_International Conference on Machine Learning (ICML)_, 2026.</span>
 
 - **[WWW'25]** [**MER-Inspector: Assessing Model Extraction Risks from An Attack-Agnostic Perspective**](https://dl.acm.org/doi/abs/10.1145/3696410.3714894) <br />
-<span class="publication-authors" markdown="span">**Xinwei Zhang**, Haibo Hu#, Qingqing Ye, Li Bai, Huadi Zheng</span><br />
+<span class="publication-authors" markdown="span"><span class="self-name">Xinwei Zhang</span>, Haibo Hu#, Qingqing Ye, Li Bai, Huadi Zheng</span><br />
 <span class="publication-venue" markdown="span">_The ACM Web Conference (WWW)_, 2025.</span>
 
 - **[TVT'24]** [**Enabling Deep Learning-based Physical-layer Secret Key Generation for FDD-OFDM Systems in Multi-Environments**](https://ieeexplore.ieee.org/document/10440494) <br />
-<span class="publication-authors" markdown="span">**Xinwei Zhang**, Guyue Li#, Junqing Zhang, Linning Peng, Aiqun Hu, Xianbin Wang</span><br />
+<span class="publication-authors" markdown="span"><span class="self-name">Xinwei Zhang</span>, Guyue Li#, Junqing Zhang, Linning Peng, Aiqun Hu, Xianbin Wang</span><br />
 <span class="publication-venue" markdown="span">_IEEE Transactions on Vehicular Technology (TVT)_, vol. 73, no. 7, pp. 10135–10149, July 2024.</span>
 
 - **[IoT-J'22]** [**Deep Learning-based Physical-Layer Secret Key Generation for FDD Systems**](https://ieeexplore.ieee.org/document/9526766) <br />
-<span class="publication-authors" markdown="span">**Xinwei Zhang**, Guyue Li#, Junqing Zhang, Aiqun Hu, Zongyue Hou, Bin Xiao</span><br />
+<span class="publication-authors" markdown="span"><span class="self-name">Xinwei Zhang</span>, Guyue Li#, Junqing Zhang, Aiqun Hu, Zongyue Hou, Bin Xiao</span><br />
 <span class="publication-venue" markdown="span">_IEEE Internet of Things Journal (IoT-J)_, vol. 9, no. 8, pp. 6081–6094, April 2022.</span>
 
 <nav class="page-toc" id="page-toc" aria-label="Table of contents">
