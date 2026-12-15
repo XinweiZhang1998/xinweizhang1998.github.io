@@ -52,7 +52,7 @@ I am seeking any postdoctoral and research positions now. Please contact me if y
 - **Trustworthy machine learning (Currently focused on)**
   - Model Copyright: [[WWW'25](https://xinweizhang1998.github.io/_pages/File/WWW25_MER_Inspector.pdf)]; [[NeurIPS'26](https://arxiv.org/pdf/2610.04860)]
   - Data Privacy: [[TIFS'25](https://xinweizhang1998.github.io/_pages/File/TIFS25_ProVFL.pdf)]; [[NeurIPS'25](https://xinweizhang1998.github.io/_pages/File/NIPS25_SHAPOOL.pdf)]; [[Usenix Security'26](https://xinweizhang1998.github.io/_pages/File/Sec26a-CoFedMID.pdf)]
-  - Large Multi-Modal Models' Security, Privacy, and Safety: [[ICML'26](https://xinweizhang1998.github.io/_pages/File/ICML_26_CAGE.pdf)]; [[TDSC'26](https://arxiv.org/pdf/2602.09431)]
+  - Large Multi-Modal Models' Security, Privacy, and Safety: [[ICML'26](https://xinweizhang1998.github.io/_pages/File/ICML_26_CAGE.pdf)]; [[TDSC'26](https://ieeexplore.ieee.org/document/11844235)]
 
 <span class='anchor' id='news'></span>
 # 🔥 News
@@ -125,7 +125,7 @@ I am seeking any postdoctoral and research positions now. Please contact me if y
 <span class='anchor' id='selected-publications'></span>
 # Selected Publications ([Full]({{ '/publications/' | relative_url }}))
 
-- **[TDSC'26]** **[Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models](https://arxiv.org/abs/2602.09431)** <br />
+- **[TDSC'26]** **[Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models](https://ieeexplore.ieee.org/document/11844235)** <br />
 <span class="publication-authors" markdown="span"><span class="self-name">Xinwei Zhang</span>, Li Bai, Tianwei Zhang, Youqian Zhang, Qingqing Ye, Hangcheng Liu, Yingnan Zhao, Ruochen Du, Haibo Hu#</span><br />
 <span class="publication-venue" markdown="span">_IEEE Transactions on Dependable and Secure Computing (TDSC)_, 2026.</span>
 
