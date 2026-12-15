@@ -98,7 +98,7 @@ author_profile: true
 <span class="publication-authors" markdown="span">Li Bai, Junxu Liu, Sen Zhang, <span class="self-name">Xinwei Zhang</span>, Qingqing Ye, Haibo Hu#</span><br />
 <span class="publication-venue" markdown="span">_USENIX Security Symposium_, 2026.</span><span class="pub-links"><a class="pub-icon pub-icon--code" href="https://github.com/BaiLibl/CoFedMID" target="_blank" rel="noopener" aria-label="Code" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="pub-icon pub-icon--pdf" href="https://xinweizhang1998.github.io/_pages/File/Sec26a-CoFedMID.pdf" target="_blank" rel="noopener" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
-- **[TDSC'26 &#124; <span class="pub-rank">CCF-A</span>]** **[Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models](https://arxiv.org/abs/2602.09431)** <br />
+- **[TDSC'26 &#124; <span class="pub-rank">CCF-A</span>]** **[Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models](https://ieeexplore.ieee.org/document/11844235)** <br />
 <span class="publication-authors" markdown="span"><span class="self-name">Xinwei Zhang</span>, Li Bai, Tianwei Zhang, Youqian Zhang, Qingqing Ye, Hangcheng Liu, Yingnan Zhao, Ruochen Du, Haibo Hu#</span><br />
 <span class="publication-venue" markdown="span">_IEEE Transactions on Dependable and Secure Computing (TDSC)_, 2026.</span><span class="pub-links"><a class="pub-icon pub-icon--pdf" href="https://arxiv.org/pdf/2602.09431" target="_blank" rel="noopener" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
