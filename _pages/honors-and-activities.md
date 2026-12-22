@@ -31,7 +31,7 @@ author_profile: true
   </thead>
   <tbody>
     <tr>
-      <td style="white-space: nowrap;">Dec. 11, 2026</td>
+      <td style="white-space: nowrap;">Dec. 21, 2026</td>
       <td>Evaluating and Mitigating Safety Risks in Vision-Language Models across Evolving Deployment Settings<br />
         <span lang="zh-CN">面向部署环境演进的多模态大模型安全评估与防护</span></td>
       <td>Micius Forum (<span lang="zh-CN">墨子论坛</span>), University of Science and Technology of China</td>
