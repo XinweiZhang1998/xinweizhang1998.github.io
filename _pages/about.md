@@ -90,7 +90,7 @@ I am seeking any postdoctoral and research positions now. Please contact me if y
 </style>
 <div class="news-scroll-container" markdown="1">
 
-- *2026.12*: Our NeurIPS 2026 paper, **Invisible Ink, Visible Lies: How Production Watermarking Causes LLMs to Hallucinate**, was one of five studies highlighted by [*Nature*](https://www.nature.com/articles/d41586-026-04106-8).
+- *2026.12*: [Our NeurIPS 2026 paper](https://arxiv.org/abs/2610.04860) is one of five studies from NeurIPS 2026 highlighted by [*Nature*](https://www.nature.com/articles/d41586-026-04106-8).
 - *2026.12*: Our paper, **Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models**, is accepted by IEEE Transactions on Dependable and Secure Computing.
 - *2026.11*: Invited to serve as an Associate Editor for [Journal on Wireless Communications and Networking](https://jwcn-eurasipjournals.springeropen.com/).
 - *2026.11*: Invited to serve as a reviewer for [WWW 2027](https://www2027.thewebconf.org/), [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027), and [ICML 2027](https://icml.cc/Conferences/2027).
