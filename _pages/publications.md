@@ -82,6 +82,16 @@ author_profile: true
 (* is the co-first author)  
 (# is the corresponding author)
 
+## 2027
+
+<div class="publication-cards" markdown="1">
+
+- **[BlockSys'27 &#124; <span class="pub-rank pub-rank--low">CCF-C</span>]** **Tracing Model Origins after Watermark Suppression with Bidirectional Activation Patching** <br />
+<span class="publication-authors" markdown="span">Aoting Hu, Jinlei Yuan, <span class="self-name">Xinwei Zhang</span>#</span><br />
+<span class="publication-venue" markdown="span">_International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems (BlockSys)_, 2027.</span>
+
+</div>
+
 ## 2026
 
 <div class="publication-cards" markdown="1">
